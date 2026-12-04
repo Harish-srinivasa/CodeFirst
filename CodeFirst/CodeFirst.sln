@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeFirst", "CodeFirst.cspr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeFirst.Tests", "..\CodeFirst.Tests\CodeFirst.Tests.csproj", "{9886303F-3192-4F6C-B653-DC1A31AED4E3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeFirst.SeleniumTests", "..\CodeFirst.SeleniumTests\CodeFirst.SeleniumTests.csproj", "{FEDCA952-6E34-48D9-83F1-E86A770F9459}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,18 @@ Global
 		{9886303F-3192-4F6C-B653-DC1A31AED4E3}.Release|x64.Build.0 = Release|Any CPU
 		{9886303F-3192-4F6C-B653-DC1A31AED4E3}.Release|x86.ActiveCfg = Release|Any CPU
 		{9886303F-3192-4F6C-B653-DC1A31AED4E3}.Release|x86.Build.0 = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|x64.Build.0 = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Debug|x86.Build.0 = Debug|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|x64.ActiveCfg = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|x64.Build.0 = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|x86.ActiveCfg = Release|Any CPU
+		{FEDCA952-6E34-48D9-83F1-E86A770F9459}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
